@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: green;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: rgb(0, 255, 0);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: green;
+}
+
+.contenedor-principal {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 15px
+}
+
+.contenedor {
+    display: flex;
+    padding: 20px;
+    gap: 20px; /* separación entre columnas */
+}
+
+/* Columna izquierda con las 2 secciones */
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1; /* Ocupa el mismo ancho que la columna derecha */
+}
+
+/* Secciones de la columna izquierda */
+.columna-izquierda aside {
+    background-color: #e4e4e4;
+    padding: 15px;
+    flex: 1; /* Ambas ocupan la misma altura */
+    border-radius: 5px;
+}
+
+/* Columna derecha (contenido principal) */
+.content {
+    background-color: #ddd;
+    padding: 15px;
+    flex: 1; /* Mismo ancho que columna izquierda */
+    border-radius: 5px;
+}
+
